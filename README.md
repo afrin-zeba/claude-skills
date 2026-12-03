@@ -1,6 +1,6 @@
 # claude-skills
 
-Custom [Claude Code](https://claude.com/claude-code) skills for interview prep, prompt engineering, stock research and agent-ready repos.
+A collection of custom Claude skills, built to be easy to use, share and adapt to your own workflow.
 
 ## Skills
 
